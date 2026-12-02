@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokedex</title>
+    <link rel="icon" type="image/x-icon" href="/static/Design/images/pokeball.ico">
+    <link rel="stylesheet" href="/static/Design/style.css">
+    <script src="/static/Animation/java.js" defer></script>
+</head>
+
+<body>
+
+    <div class="Pokedex-header">
+        <input class="pokecherche" type="text" id="searchInput" placeholder="Rechercher un Pokémon...">
+        <button id="catFactBtn">🐱 Cat Fact</button>
+        <button id="pokeFactBtn">mon pokemon favoris</button>
+        <button id="pokeFactBtn2">reset</button>
+        <img class="pokelogo" src="/static/Design/images/pokelogo.webp" alt="logo pokemon">
+    </div>
+
+    <p id="catFactText"></p>
+
+    <div class="Pokedex">
+
+        <div class="PokeTemplate">
+            <div class="PokeTitre">
+                <h1>Groudon</h1><h1>120PV</h1>
+            </div>
+            <div class="PokePhoto">
+                <img class="TempPokePhoto" src="/static/Design/images/gourmon.jpg" alt="groudon">
+                <ol class="PokeDesc">
+                    <li>Séisme Ardent</li>
+                    <br>
+                    <li>Lave Rugissante</li>
+                </ol>
+                <p class="blabla">Il fait trembler la terre à chaque pas et réveille les volcans endormis. Personne n'ose s'approcher de sa colère.</p>
+            </div>
+        </div>
+
+        <div class="PokeTemplate eau">
+            <div class="PokeTitre">
+                <h1>Amphinobi</h1><h1>130PV</h1>
+            </div>
+            <div class="PokePhoto">
+                <img class="TempPokePhoto" src="/static/Design/images/amphi.jpg" alt="amphinobi">
+                <ol class="PokeDesc">
+                    <li>Shuriken d'Écume</li>
+                    <br>
+                    <li>Lame des Marées</li>
+                </ol>
+                <p class="blabla">Silencieux comme l'ombre d'une vague, il frappe avant même qu'on ait entendu l'eau bouger.</p>
+            </div>
+        </div>
+
+        <div class="PokeTemplate electrik">
+            <div class="PokeTitre">
+                <h1>Pikachu</h1><h1>80PV</h1>
+            </div>
+            <div class="PokePhoto">
+                <img class="TempPokePhoto" src="/static/Design/images/background.jpg" alt="pikachu">
+                <ol class="PokeDesc">
+                    <li>Fouet éléctrique</li>
+                    <br>
+                    <li>Queue de fer</li>
+                </ol>
+                <p class="blabla">Ses joues crépitent dès qu'il est excité. Mieux vaut ne pas le chatouiller un jour d'orage.</p>
+            </div>
+        </div>
+
+        <div class="PokeTemplate plante">
+            <div class="PokeTitre">
+                <h1>Bulbizarre</h1><h1>110PV</h1>
+            </div>
+            <div class="PokePhoto">
+                <img class="TempPokePhoto" src="/static/Design/images/bulb.webp" alt="bulbizarre">
+                <ol class="PokeDesc">
+                    <li>Fouet Épineux</li>
+                    <br>
+                    <li>Spore Sommeil</li>
+                </ol>
+                <p class="blabla">Il se camoufle dans la forêt et attend patiemment sa proie. Ses fleurs dégagent un parfum qui endort tout le monde.</p>
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
